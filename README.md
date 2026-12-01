@@ -22,7 +22,7 @@ Q-learning decision layer.
   * 1960 runs in the main campaign (seeds 1 to 10), all 30 nodes;
   * 20 benign mobile runs on fresh seeds (11 to 20), all 30 nodes;
   * 740 runs in a second campaign on fresh seeds (21 to 45): attack rate, ablations, matched references, reception loss, CPU profiling and the two trace runs (732 runs at 30 nodes), plus the 8 scale pilots (seeds 1 and 2), which only served the scale gate and are not part of the reported comparison.
-* Hypothesis decisions, using the decision rules fixed in the proposal (`output/hypotheses/evidence.json`):
+* Hypothesis decisions, using the decision rules in the final revision of the proposal (`output/hypotheses/evidence.json`). The order in which the rules were written and the runs were made is in `docs/PROPOSAL_CHECKLIST.md`:
 
 | Hypothesis | Decision |
 |---|---|
@@ -109,7 +109,7 @@ are not tracked. Details and expected outputs are in
 | RQ3. To what extent do DAO-consistency evidence and repair change detection and resilience? | O3, O4 | `main.jsonl`, `limsd.jsonl`, `learning_v2.jsonl` | `output/results/stats_rq3_rq4_proposed_vs_baselines.csv`, `output/results/resilience.csv` |
 | RQ4. How does the Q-learning layer change false positives, latency and resilience? | O6 | `learning_v2.jsonl` (defense 7) against defense 4 (learning off); `learning_fp_extension.jsonl` | `output/results/stats_rq3_rq4_proposed_vs_baselines.csv`, `output/preliminary/learning_fp_extension_summary.csv` |
 | RQ5. How consistent are the effects across seeds, attacker fractions, mobility, attack rates and reception loss? | O4, O5 | all plans; `output/experiments/journal_extension/` | `output/experiments/journal_extension/analysis/paired_comparisons.csv` |
-| Mathematical checks before simulation | O6 | none | `output/theory/theory_check.json` |
+| Numerical checks of the mathematical analysis | O6 | none | `output/theory/theory_check.json` |
 
 ## Folder map
 

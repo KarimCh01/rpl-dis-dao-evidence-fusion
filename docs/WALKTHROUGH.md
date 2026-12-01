@@ -386,8 +386,9 @@ in the paper's tables. In the firmware the two versions are the macros
 `DEF_AEF_RL` (6) and `DEF_AEF_RL2` (7); the names are the ones the firmware was
 built with and stay unchanged because the run provenance hashes the source.
 
-**Math first.** Before any simulation, `analysis/check_theory.py` checks the
-proposal's claims numerically: the detection-delay bounds (every simulated delay
+**Numerical checks.** The learning analysis was checked before the first
+learning run. The DAO-channel analysis was written after the first 1330 runs.
+`analysis/check_theory.py` checks both numerically: the detection-delay bounds (every simulated delay
 lies between `T_w` and `(k*+2) T_w`), the false-alarm bound (measured rate below
 `L q^(k*+1)`), the learned policy with gamma = 0 (isolate when the probability that
 the anomaly persists is above 1/2), the bound `|Q| <= 4`, and the exploration
@@ -790,7 +791,7 @@ Two-sided Wilcoxon, Holm-corrected within each comparison and metric
   changes delivery by less than one point; one-window instead of two-window DAO
   evidence raises the static FPR from 11.8% to 20.5%.
 
-H3 as pre-specified ("higher detection accuracy against the combined attack",
+H3 as stated in the proposal ("higher detection accuracy against the combined attack",
 decided on TPR, precision and FPR) is not supported. Resilience is improved:
 downward delivery and ARI are higher in every condition, detection is faster,
 and detection accuracy is higher against DAO manipulation alone, which DIS-FDM

@@ -62,7 +62,7 @@ make reproduce-paper
 ```
 
 This runs step 2, reparses the 740 logs of the second campaign and the 20 fresh
-benign runs, decides hypotheses H1 to H5 with the decision rules fixed in the
+benign runs, decides hypotheses H1 to H5 with the decision rules stated in the
 proposal (`analysis/test_hypotheses.py`), counts which rule isolated each honest
 node (`analysis/false_isolation_reasons.py`), and
 rebuilds every table and figure used by the paper in `full_paper/generated/`.

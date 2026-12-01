@@ -395,7 +395,7 @@ def main():
     ]
     (TEX / "hypothesis_table.tex").write_text(
         "\\begin{tabularx}{\\textwidth}{@{}l>{\\raggedright}p{0.17\\textwidth}>{\\raggedright}p{0.2\\textwidth}X>{\\raggedright\\arraybackslash}p{0.13\\textwidth}@{}}\n"
-        "\\toprule\nHyp. & Alternative hypothesis ($H_1$) & Pre-specified decision rule & Evidence (significant conditions / tested, Holm $p_H<0.05$) & Decision\\\\\n"
+        "\\toprule\nHyp. & Alternative hypothesis ($H_1$) & Decision rule & Evidence (significant conditions / tested, Holm $p_H<0.05$) & Decision\\\\\n"
         "\\midrule\n"
         + "\n".join(" & ".join(r) + " \\\\" for r in rows)
         + "\n\\bottomrule\n\\end{tabularx}\n"
